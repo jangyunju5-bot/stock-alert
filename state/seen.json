@@ -1,7 +1,7 @@
 {
  "daily": {
   "date": "2026-12-10",
-  "newscount:NVDA": 4
+  "newscount:NVDA": 5
  },
  "heartbeat": "2026-12-10",
  "seen": {
@@ -84,7 +84,33 @@
    "a6e92f48d0ca",
    "eb70057f9956",
    "cc0c25db870a",
-   "8ec2fe5b639e"
+   "8ec2fe5b639e",
+   "ed04cfe76b17",
+   "a2eb4a9d776b",
+   "ba46961270d5",
+   "1bf07a38a648",
+   "cdbbb169cc64",
+   "2319fde8792d",
+   "9e9e9128ac00",
+   "e5f6e8853da2",
+   "f427aff7b739",
+   "d1623612bd99",
+   "5e045b568832",
+   "7b6d4395e66f",
+   "185e7434e9e1",
+   "9790778aadbf",
+   "8dc40e3d68c6",
+   "174d13095e85",
+   "b157f43191dc",
+   "5322461f0794",
+   "4dea12fbdd97",
+   "0a21b1fa9a75",
+   "dff9a68010df",
+   "e1419230f8cd",
+   "9ec976a00491",
+   "0f3f55db212a",
+   "7c9bc12ed7ed",
+   "56500344d96c"
   ]
  },
  "started": [
