@@ -1,0 +1,49 @@
+# ============================================================
+#  관심 종목 설정 파일 — 이 파일만 수정하시면 됩니다.
+#  (종목 추가: stocks 아래에 "- ticker:" 블록을 복사해 붙여넣기)
+# ============================================================
+
+settings:
+  price_move_alert_pct: 7        # 하루 등락률이 ±7% 이상이면 즉시 알림
+  realtime_news_daily_cap: 5     # 즉시 뉴스 알림 하루 최대 건수 (초과분은 아침 요약에서 확인)
+  quiet_hours_kst: [1, 6]        # 새벽 1시~6시(KST)에는 뉴스 알림을 무음 처리 (공시·급변은 그대로)
+  daily_news_count: 5            # 아침 요약에 넣을 뉴스 건수
+  ai_summary: true               # AI 한국어 요약 (GitHub Models 무료 사용)
+  ai_model: openai/gpt-4o-mini
+
+  # 제목에 이 단어가 들어간 뉴스만 "즉시 알림"으로 보냅니다. 나머지는 아침 요약으로.
+  urgent_keywords:
+    - acquisition
+    - acquire
+    - merger
+    - guidance
+    - outlook
+    - CEO
+    - CFO
+    - resign
+    - lawsuit
+    - investigation
+    - probe
+    - antitrust
+    - export
+    - ban
+    - restriction
+    - tariff
+    - buyback
+    - repurchase
+    - dividend
+    - stock split
+    - downgrade
+    - upgrade
+    - recall
+
+stocks:
+  - ticker: NVDA
+    name: NVIDIA
+    cik: 1045810                 # SEC 기업 고유번호 (엔비디아)
+    news_query: 'NVIDIA OR NVDA'
+    fair_value:                  # 적정가치($) — 정하시면 숫자 입력 (예: 150). 비워두면 목표가 알림 꺼짐
+    margin_of_safety: 0.25       # 안전마진 25% → 적정가치의 75% 이하로 내려오면 매수 검토 알림
+    competitors: [AMD, AVGO]     # 경쟁사 (아침 요약에 등락률 함께 표시)
+    thesis: []                   # 투자 논리 — 예: ["데이터센터 매출 성장 지속", "CUDA 생태계 해자"]
+                                 # 적어두시면 매주 토요일 점검 질문을 보내드립니다.
