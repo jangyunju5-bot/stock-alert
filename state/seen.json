@@ -7,11 +7,6 @@
  "heartbeat": "2026-12-12",
  "seen": {
   "news:NVDA": [
-   "e5fcd75974a8",
-   "130c4a8d00ec",
-   "8deeb884ad56",
-   "d6f9215d7b76",
-   "96bd2fb4a5d5",
    "8bef99b468f1",
    "31784754d18e",
    "7bc2b1bf0c61",
@@ -606,7 +601,12 @@
    "8893e0d4b002",
    "7c8c821a44ca",
    "65700f5d0233",
-   "e96cfea260de"
+   "e96cfea260de",
+   "7854779f1638",
+   "0d66ec8c4890",
+   "ee9be6b5c004",
+   "afe1d3c1746a",
+   "73c23bc430d1"
   ]
  },
  "started": [
