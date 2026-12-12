@@ -1,18 +1,11 @@
 {
  "daily": {
   "date": "2026-12-12",
-  "newscount:NVDA": 1
+  "newscount:NVDA": 2
  },
  "heartbeat": "2026-12-12",
  "seen": {
   "news:NVDA": [
-   "d7826e87dbd3",
-   "7d9b288e5361",
-   "460203207aa0",
-   "2ee601fc7bde",
-   "34196ecad1bb",
-   "84491b3a2f5d",
-   "81410c47e429",
    "bfe5e0c96031",
    "7527b94cbb99",
    "d38b79fe1eb7",
@@ -605,7 +598,14 @@
    "73c23bc430d1",
    "ed2aa2da12d2",
    "37efd0fadad3",
-   "40939da928a9"
+   "40939da928a9",
+   "3f92a1b489b6",
+   "b1e3406cc47f",
+   "e3573d0fb11f",
+   "9d949a3935f7",
+   "3283feeb29ed",
+   "df5e45124a13",
+   "923dd1962abf"
   ]
  },
  "started": [
